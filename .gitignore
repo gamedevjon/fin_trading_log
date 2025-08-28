@@ -1,0 +1,7 @@
+.env
+backend/.env
+config/
+vite.config.js
+/node_modules
+package-lock.json
+package.json
